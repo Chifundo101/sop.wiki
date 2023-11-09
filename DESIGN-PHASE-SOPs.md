@@ -20,7 +20,7 @@ System modules and interfaces should be defined
 ## 2	USE CASE DIAGRAM
 Business analyst should document use case diagram to provide high level view of the system to help communicate the functional requirements of the system, enabling stakeholders to understand the systems behaviour and ways which different actors interact with it.
 ### 2.1	DO WE NEED TO DEFINE A WAY TO DO IT?
-•	Maybe
+       • Maybe
 ### 2.2	RESPONSIBLE
 •	Business analyst/Tech lead
 ### 2.3	WHEN
